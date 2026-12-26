@@ -5,6 +5,7 @@ Full-stack web developer and **NSS coordinator** focused on impactful software a
 ## 🌐 Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Parthlhosla196)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khoslaparth55@gmail.com)
 
 ## 💻 Tech Stack
 
@@ -36,6 +37,4 @@ Full-stack web developer and **NSS coordinator** focused on impactful software a
 
 <!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub handle -->
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parth-Khosla-1)
-![](https://komarev.com/ghpvc/?username=Parth-Khosla-1&icon=0&color=1&style=flat-square)
 
-> Tip: Removed the broken trophies, quote card, and contributor-stat images. If you want a visual chart that rarely breaks, generate a contribution snake/graph via a GitHub Action on your profile repo instead of hotlinking third-party stat servers.
